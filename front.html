@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rei's Portfolio</title>
+
+  <!-- Pixel font: Press Start 2P -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="design.css" />
+</head>
+<body>
+
+  <main id="stage">
+    <div id="gameboy-wrapper">
+      <!-- Blender animation -->
+      <video id="gameboy-video" autoplay muted playsinline>
+        <source src="gameboy-intro.webm" type="video/webm" />
+      </video>
+
+      <div id="screen-light"></div>
+    </div>
+
+    <div id="welcome-ui">
+      <div id="title-wrap" class="fade-block">
+        <h1 class="slow-pulse">Welcome to<br />Rei's Portfolio</h1>
+      </div>
+
+      <div id="prompt-wrap" class="fade-block">
+        <p class="slow-pulse">[Press anywhere to begin reading]</p>
+      </div>
+    </div>
+  </main>
+
+  <section id="portfolio-content" class="hidden">
+    <h2>Inside the Digiverse</h2>
+    <p>Add background and content here.</p>
+  </section>
+
+  <script src="anim.js"></script>
+</body>
+</html>
